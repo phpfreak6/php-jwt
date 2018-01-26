@@ -3,3 +3,5 @@ phpunit.phar
 phpunit.phar.asc
 composer.phar
 composer.lock
+config.bat
+node_modules
